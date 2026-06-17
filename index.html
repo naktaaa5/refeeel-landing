@@ -1,0 +1,692 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RE:FEEEL — 경험은 있는데 기준이 없는 사업자를 위한 브랜드 전략 시스템</title>
+<meta name="description" content="RE:FEEEL은 소규모 사업자의 브랜드 메시지가 소비자에게도 AI에게도 '발견되는 구조'를 만드는 1인 브랜드 전략 시스템입니다. RE:BRAND 클래스·RE:KIT·1:1 컨설팅으로 기준부터 잡습니다.">
+<meta property="og:title" content="RE:FEEEL — 발견되는 브랜드를 만드는 전략 시스템">
+<meta property="og:description" content="기준이 먼저, 도구는 그다음. 소비자에게도 AI에게도 발견되는 브랜드를 만듭니다.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://refeeel.com">
+<meta name="robots" content="index,follow">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="preload" as="style" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard-dynamic-subset.css" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard-dynamic-subset.css"></noscript>
+<style>
+  :root{
+    --bg:#ffffff; --bg-2:#F7F5F3; --card:#ffffff; --line:rgba(0,0,0,.09); --line-2:rgba(0,0,0,.15);
+    --ink:#1B1B1F; --dim:#5C5A61; --faint:#9A979E;
+    --orange:#E75519; --blue:#6465F5; --yellow:#F5CA43;
+    --brand:#E75519; --brand-soft:rgba(231,85,25,.10);
+    --grad:linear-gradient(105deg,#F5CA43 0%,#E75519 46%,#6465F5 100%);
+    --display:'Pretendard',-apple-system,system-ui,sans-serif;
+    --sans:'Pretendard',-apple-system,system-ui,sans-serif;
+    --mono:'Pretendard',-apple-system,system-ui,sans-serif;
+    --max:720px; --pad:clamp(20px,6vw,40px); --rad:18px;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{margin:0; background:var(--bg); color:var(--ink); font-family:var(--sans);
+    -webkit-font-smoothing:antialiased; letter-spacing:-0.01em; line-height:1.7; font-size:16px;}
+  .wrap{max-width:var(--max); margin:0 auto; padding:0 var(--pad);}
+  .hl{background:var(--grad); -webkit-background-clip:text; background-clip:text; color:transparent;}
+
+  nav{position:sticky; top:0; z-index:30; border-bottom:1px solid var(--line);
+    background:rgba(255,255,255,0.72); backdrop-filter:blur(12px);}
+  nav .wrap{display:flex; align-items:center; justify-content:space-between; height:64px;}
+  .logo{font-family:var(--display); font-weight:800; font-size:19px; letter-spacing:-0.02em; color:var(--ink); text-decoration:none;}
+  .nav-r{display:flex; align-items:center; gap:22px;}
+  .nav-r a{font-family:var(--mono); font-size:11.5px; letter-spacing:0.04em; color:var(--dim); text-decoration:none;}
+  .nav-r a:hover{color:var(--ink);}
+  .nav-cta{font-family:var(--sans)!important; font-weight:800; font-size:12.5px!important; color:#fff!important;
+    background:var(--grad); padding:9px 16px; border-radius:8px; letter-spacing:-0.01em!important;}
+  @media(max-width:640px){.nav-r a:not(.nav-cta){display:none;}}
+
+  section{padding:clamp(104px,18vw,172px) 0; position:relative;}
+  .bg2{background:var(--bg-2);}
+  h2{font-family:var(--display); font-weight:800; font-size:clamp(30px,6.4vw,46px); line-height:1.16;
+    letter-spacing:-0.035em; margin:0 0 30px;}
+  .lead{font-size:clamp(16px,2.4vw,18.5px); color:var(--dim); line-height:1.85; margin:0;}
+  .lead b{font-weight:700; color:var(--ink);}
+  .center{text-align:center;} .center .lead{margin-left:auto; margin-right:auto; max-width:40ch;}
+
+  .cta-row{display:flex; align-items:center; gap:18px; flex-wrap:wrap; margin-top:48px;}
+  .center .cta-row{justify-content:center;}
+  .btn-pri{display:inline-flex; align-items:center; gap:9px; font-family:var(--sans); font-weight:800; font-size:16px;
+    color:#fff; background:var(--grad); padding:17px 30px; border-radius:12px; text-decoration:none;
+    box-shadow:0 12px 44px -12px rgba(231,85,25,.5); transition:transform .16s, box-shadow .16s;}
+  .btn-pri:hover{transform:translateY(-2px); box-shadow:0 18px 54px -14px rgba(100,101,245,.55);}
+  .btn-sec{font-family:var(--sans); font-weight:700; font-size:15px; color:var(--ink); text-decoration:none;
+    border:1px solid var(--line-2); padding:16px 24px; border-radius:12px; transition:border-color .16s, background .16s;}
+  .btn-sec:hover{border-color:var(--brand); background:var(--brand-soft);}
+
+  /* ===== INTERACTIVE HERO ===== */
+  .hero{position:relative; min-height:calc(100svh - 64px); overflow:hidden; display:flex; align-items:center; justify-content:center;
+    background:
+      radial-gradient(1100px 680px at 50% 4%, rgba(100,101,245,.20), transparent 60%),
+      radial-gradient(820px 560px at 72% 30%, rgba(245,202,67,.10), transparent 60%),
+      radial-gradient(900px 620px at 35% 64%, rgba(231,85,25,.14), transparent 62%),
+      var(--bg);}
+  .stars{position:absolute; inset:0; z-index:1; pointer-events:none; display:none;} /* 라이트 배경에선 별가루 숨김 */
+  .star{position:absolute; border-radius:50%; background:#fff; animation:tw 3s ease-in-out infinite;}
+  @keyframes tw{0%,100%{opacity:.18;}50%{opacity:.95;}}
+  .glow{position:absolute; z-index:2; top:32%; left:50%; width:240px; height:340px; transform:translate(-50%,-50%);
+    background:var(--grad); border-radius:130px; filter:blur(52px); opacity:.45; pointer-events:none;}
+  .glow2{position:absolute; z-index:2; top:32%; left:50%; width:120px; height:300px; transform:translate(-50%,-50%) rotate(8deg);
+    background:var(--grad); border-radius:80px; filter:blur(9px); opacity:.8; pointer-events:none;
+    box-shadow:0 0 90px 22px rgba(100,101,245,.28);}
+  .cards{position:absolute; inset:0; z-index:3; pointer-events:none;}
+  .cw{position:absolute; transition:transform .25s cubic-bezier(.2,.6,.2,1); will-change:transform;}
+  .hcard{width:100%; border-radius:14px; overflow:hidden; border:1px solid rgba(0,0,0,.10);
+    box-shadow:0 20px 50px -24px rgba(0,0,0,.22); background:linear-gradient(150deg,#efeae6,#e2dbd4);
+    animation:float linear infinite; transform:rotate(var(--r,0deg));}
+  .hcard img{display:block; width:100%; height:100%; object-fit:cover; aspect-ratio:4/5;}
+  .hcard.broken{position:relative;}
+  .hcard.broken:after{content:"RE:KIT"; position:absolute; inset:0; display:flex; align-items:center; justify-content:center; font-family:var(--mono); font-size:11px; color:rgba(0,0,0,.40);}
+  @keyframes float{0%{transform:rotate(var(--r,0deg)) translateY(0);}50%{transform:rotate(var(--r,0deg)) translateY(-16px);}100%{transform:rotate(var(--r,0deg)) translateY(0);}}
+  .scrim{position:absolute; z-index:4; inset:0; pointer-events:none;
+    background:radial-gradient(760px 440px at 50% 62%, rgba(255,255,255,.92), rgba(255,255,255,.55) 56%, transparent 80%);}
+  .hero-content{position:relative; z-index:5; text-align:center; padding:0 clamp(20px,6vw,40px); max-width:760px;}
+  .htrust{display:inline-flex; align-items:center; gap:9px; font-family:var(--mono); font-size:12px; color:#B5400F;
+    background:var(--brand-soft); border:1px solid var(--line); padding:8px 16px; border-radius:30px; margin-bottom:28px; backdrop-filter:blur(4px);}
+  .htrust .dot{width:7px;height:7px;border-radius:50%;background:var(--orange); box-shadow:0 0 10px 1px rgba(231,85,25,.9); animation:pulse 2.4s infinite;}
+  @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(231,85,25,.5);}70%{box-shadow:0 0 0 8px rgba(231,85,25,0);}100%{box-shadow:0 0 0 0 rgba(231,85,25,0);}}
+  .hero h1{font-family:var(--display); font-weight:800; font-size:clamp(40px,9vw,72px); line-height:1.1; letter-spacing:-0.04em; margin:0 0 26px;}
+  .hero .sub{font-size:clamp(16px,2.6vw,20px); color:var(--dim); line-height:1.85; margin:0 auto 46px; max-width:38ch;}
+  .hero .sub b{color:var(--ink); font-weight:700;}
+  .scroll{position:absolute; z-index:5; bottom:24px; left:50%; transform:translateX(-50%); font-family:var(--mono); font-size:10px; letter-spacing:.2em; color:var(--faint);}
+  @media (max-width:680px){ .cw.opt{display:none;} .glow{width:170px;height:250px;} }
+  @media (prefers-reduced-motion:reduce){ .hcard{animation:none;} .cw{transition:none;} .star{animation:none;opacity:.5;} .track{animation:none!important;} .htrust .dot{animation:none;} }
+
+  /* caliber */
+  .cal-head{font-family:var(--display); font-weight:800; font-size:clamp(28px,6.6vw,50px); line-height:1.12; letter-spacing:-0.035em; margin:0 0 18px;}
+  .cal-sub{font-size:clamp(15px,2.3vw,17px); color:var(--dim); margin:0 0 50px;}
+  .cal-nums{display:grid; grid-template-columns:1fr 1fr; gap:26px; max-width:440px; margin:0 auto;}
+  .cal-nums .n{font-family:var(--display); font-weight:800; font-size:clamp(34px,6vw,48px); line-height:1; letter-spacing:-0.03em;
+    background:var(--grad); -webkit-background-clip:text; background-clip:text; color:transparent;}
+  .cal-nums .k{font-size:12.5px; color:var(--faint); margin-top:12px; line-height:1.5;}
+
+  .bigline{font-family:var(--display); font-weight:800; font-size:clamp(26px,5.8vw,42px); line-height:1.22; letter-spacing:-0.032em; margin:38px 0 0;}
+  .story-sec{padding:clamp(120px,24vw,210px) 0;}
+  .story-sec h2{margin-bottom:36px;}
+  .story-sec .lead{margin-bottom:0;}
+  .story-sec .bigline{margin-top:clamp(64px,12vw,118px);}
+
+  .four{display:grid; gap:0; margin-top:6px;}
+  .fr{border-top:1px solid var(--line); padding:26px 0; display:grid; grid-template-columns:140px 1fr; gap:20px; align-items:baseline;}
+  .fr .q{font-family:var(--display); font-weight:800; font-size:19px; letter-spacing:-0.02em;}
+  .fr .q small{display:block; font-family:var(--mono); font-weight:400; font-size:10.5px; letter-spacing:0.1em; color:var(--brand); text-transform:uppercase; margin-top:5px;}
+  .fr p{font-size:15px; color:var(--dim); margin:0; line-height:1.65;}
+  .fr p b{color:var(--ink); font-weight:700;}
+  .four-foot{margin-top:30px; font-size:clamp(15px,2.3vw,17px); color:var(--dim); line-height:1.7;}
+  .four-foot b{color:var(--ink); font-weight:700;}
+
+  .fflow{margin-top:48px; text-align:center;}
+  .fstep{padding:clamp(48px,9vw,84px) 0; opacity:0; transform:translateY(30px); transition:opacity .7s ease, transform .7s ease;}
+  .fstep.in{opacity:1; transform:none;}
+  .ficon{width:clamp(50px,10vw,66px); margin:0 auto;}
+  .ficon svg{width:100%; height:auto; display:block; overflow:visible;}
+  .ficon .ln{fill:none; stroke:url(#fgrad); stroke-width:2; stroke-linecap:round; stroke-linejoin:round; stroke-dasharray:1; stroke-dashoffset:1; transition:stroke-dashoffset 1.1s ease .15s;}
+  .fstep.in .ficon .ln{stroke-dashoffset:0;}
+  .ficon .dot{fill:url(#fgrad); opacity:0; transition:opacity .5s ease .9s;}
+  .fstep.in .ficon .dot{opacity:1;}
+  .fstep .en4{font-family:var(--mono); font-size:11px; letter-spacing:0.2em; text-transform:uppercase; color:var(--brand); margin-top:24px;}
+  .fstep .q4{font-family:var(--display); font-weight:800; font-size:clamp(26px,5.8vw,40px); letter-spacing:-0.03em; line-height:1.18; margin-top:14px;}
+  .fstep p{font-size:clamp(16px,2.4vw,18.5px); color:var(--dim); line-height:1.85; margin:22px auto 0; max-width:28ch;}
+  .fstep p b{color:var(--ink); font-weight:700;}
+  .fconn{width:1px; height:clamp(40px,7vw,64px); margin:0 auto; background:linear-gradient(180deg,transparent,rgba(231,85,25,.5),transparent);}
+  @media (prefers-reduced-motion:reduce){.fstep{opacity:1; transform:none;} .ficon .ln{stroke-dashoffset:0;} .ficon .dot{opacity:1;}}
+
+  .story{border:1px solid var(--line); border-radius:var(--rad); background:var(--card); padding:clamp(28px,7vw,46px); margin-top:8px; text-align:center;}
+  .story .q{font-family:var(--display); font-weight:700; font-size:clamp(18px,3.4vw,24px); line-height:1.55; letter-spacing:-0.02em; margin:0; color:var(--ink);}
+  .story .q b{background:var(--grad); -webkit-background-clip:text; background-clip:text; color:transparent;}
+  .insight{margin-top:24px; font-size:clamp(15.5px,2.4vw,18px); color:var(--dim); line-height:1.75; text-align:center; max-width:42ch; margin-left:auto; margin-right:auto;}
+  .insight b{color:var(--ink); font-weight:700;}
+  .insight .em{background:var(--grad); -webkit-background-clip:text; background-clip:text; color:transparent; font-weight:800;}
+
+  .prod{display:grid; gap:14px; margin-top:46px;}
+  .pcard{position:relative; border:1px solid var(--line); border-radius:var(--rad); background:var(--card);
+    padding:clamp(24px,6vw,32px); text-decoration:none; color:inherit;
+    display:grid; grid-template-columns:1fr auto; gap:14px 20px; align-items:center; transition:transform .16s, border-color .16s, background .16s;}
+  .pcard:hover{transform:translateY(-3px); border-color:var(--line-2); background:#F7F5F3;}
+  .pcard.feat{border-color:rgba(231,85,25,.55); background:linear-gradient(180deg,rgba(231,85,25,.08),var(--card));}
+  .pcard .step{font-family:var(--mono); font-size:11px; letter-spacing:0.08em; text-transform:uppercase; color:var(--brand); margin-bottom:10px;}
+  .pcard .pname{font-family:var(--display); font-weight:800; font-size:24px; letter-spacing:-0.03em; margin-bottom:7px;}
+  .pcard .pdesc{font-size:14.5px; color:var(--dim); line-height:1.6;}
+  .pcard .pright{text-align:right; white-space:nowrap;}
+  .pcard .price{font-weight:800; font-size:18px;} .pcard .price small{font-weight:500; font-size:12px; color:var(--faint);}
+  .pcard .go{font-family:var(--mono); font-size:11.5px; color:var(--brand); margin-top:6px;}
+  .badge{position:absolute; top:-11px; left:24px; font-family:var(--mono); font-size:10.5px; font-weight:600; letter-spacing:0.05em; color:#fff; background:var(--grad); padding:5px 12px; border-radius:20px;}
+  @media(max-width:560px){.pcard{grid-template-columns:1fr;} .pcard .pright{text-align:left;}}
+
+  .cons{display:grid; grid-template-columns:1fr 1fr; gap:14px; margin-top:46px;}
+  .ccard{position:relative; border:1px solid var(--line); border-radius:var(--rad); background:var(--card); padding:clamp(26px,6vw,34px); display:flex; flex-direction:column;}
+  .ccard.feat{border-color:rgba(100,101,245,.5); background:linear-gradient(180deg,rgba(100,101,245,.08),var(--card));}
+  .ccard .ct{font-family:var(--display); font-weight:800; font-size:21px; letter-spacing:-0.02em; margin-bottom:10px;}
+  .ccard .cd{font-size:14px; color:var(--dim); line-height:1.65; margin-bottom:22px; flex:1;}
+  .ccard .opt{display:flex; align-items:baseline; justify-content:space-between; gap:10px; padding:11px 0; border-top:1px dashed var(--line);}
+  .ccard .opt span{font-size:13.5px; color:var(--dim);}
+  .ccard .opt b{font-family:var(--display); font-weight:800; font-size:17px;}
+  .ccard .single{font-family:var(--display); font-weight:800; font-size:26px; letter-spacing:-0.02em; margin-bottom:2px;}
+  .ccard .vat{font-size:12px; color:var(--faint);}
+  .ccard .cgo{margin-top:20px; font-family:var(--sans); font-weight:700; font-size:14px; color:var(--brand); text-decoration:none;}
+  @media(max-width:620px){.cons{grid-template-columns:1fr;}}
+
+  .flag-visual{aspect-ratio:9/16; border-radius:var(--rad); border:1px solid var(--line); margin:0 auto 36px; max-width:300px; width:100%; overflow:hidden;
+    background:linear-gradient(150deg,#efeae6,#e2dbd4); display:flex; align-items:center; justify-content:center;}
+  .flag-visual video{display:block; width:100%; height:100%; object-fit:cover;}
+  .flag-meta{font-family:var(--mono); font-size:12.5px; color:var(--dim); margin:0 0 12px; display:flex; gap:20px; justify-content:center;}
+  .flag-price{font-size:26px; font-weight:800; margin:0 0 24px; letter-spacing:-0.02em;}
+  .pull{font-family:var(--display); font-weight:700; font-size:clamp(17px,2.8vw,20px); letter-spacing:-0.02em; line-height:1.55; margin:0 auto 30px; max-width:30ch;}
+  .pull b{background:var(--grad); -webkit-background-clip:text; background-clip:text; color:transparent;}
+
+  .marquee{margin-top:46px; overflow:hidden; -webkit-mask-image:linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent); mask-image:linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent);}
+  .track{display:flex; gap:16px; width:max-content; animation:slide 48s linear infinite;}
+  .marquee:hover .track{animation-play-state:paused;}
+  @keyframes slide{from{transform:translateX(0);}to{transform:translateX(-50%);}}
+  .kcard{width:210px; flex:none; border:1px solid var(--line); border-radius:14px; overflow:hidden; background:var(--card); text-decoration:none; color:inherit; transition:transform .16s, border-color .16s;}
+  .kcard:hover{transform:translateY(-4px); border-color:var(--brand);}
+  .kcard .thumb{aspect-ratio:4/5; position:relative; background:linear-gradient(150deg,#efeae6,#e2dbd4);}
+  .kcard .thumb img{width:100%; height:100%; object-fit:cover; display:block;}
+  .kcard .thumb:after{content:"무료"; position:absolute; top:10px; left:10px; font-family:var(--mono); font-size:9.5px; font-weight:600; color:#fff; background:var(--grad); padding:3px 9px; border-radius:20px;}
+  .kcard .cap{padding:14px 15px 17px;}
+  .kcard .tag{font-family:var(--mono); font-size:10px; color:var(--brand); margin-bottom:7px;}
+  .kcard h4{font-family:var(--display); font-weight:700; font-size:14px; letter-spacing:-0.02em; line-height:1.4; margin:0;}
+
+  .capture{margin-top:60px; text-align:center;}
+  .capture strong{font-family:var(--display); font-weight:800; font-size:clamp(19px,3vw,23px); letter-spacing:-0.02em; display:block; margin-bottom:8px;}
+  .capture span{font-size:14px; color:var(--dim); display:block; margin-bottom:24px;}
+
+  .def{display:grid; grid-template-columns:1fr 1fr; gap:13px; margin:44px 0 0; text-align:left;}
+  .dcard{border:1px solid var(--line); border-radius:14px; background:var(--card); padding:24px;}
+  .dcard .dl{font-family:var(--mono); font-size:11px; letter-spacing:0.08em; text-transform:uppercase; color:var(--brand); margin-bottom:11px;}
+  .dcard p{margin:0; font-size:14.5px; color:var(--dim); line-height:1.6;}
+  .fit{display:grid; grid-template-columns:1fr 1fr; gap:14px; margin-top:46px; text-align:left;}
+  @media(max-width:620px){.fit{grid-template-columns:1fr;}}
+  .fitcard{border:1px solid var(--line); border-radius:16px; background:var(--card); padding:clamp(22px,5vw,30px);}
+  .fitcard.no{background:#FBF7F5;}
+  .fitcard .ft{font-family:var(--display); font-weight:800; font-size:18px; letter-spacing:-0.02em; margin-bottom:14px; display:flex; align-items:center; gap:9px;}
+  .fitcard.yes .ft{color:#1f9d57;} .fitcard.no .ft{color:#d6543a;}
+  .fitcard ul{margin:0; padding:0; list-style:none;}
+  .fitcard li{font-size:14.5px; color:var(--dim); line-height:1.55; padding:10px 0 10px 24px; position:relative; border-top:1px solid var(--line);}
+  .fitcard li:first-child{border-top:none;}
+  .fitcard li:before{position:absolute; left:0; top:10px; font-family:var(--mono); font-size:13px; font-weight:600;}
+  .fitcard.yes li:before{content:"\2713"; color:#1f9d57;}
+  .fitcard.no li:before{content:"\2715"; color:#d6543a;}
+  .fitcard li b{color:var(--ink); font-weight:700;}
+
+  .faq{margin-top:44px; text-align:left;}
+  details{border-top:1px solid var(--line); padding:22px 0;} details:last-child{border-bottom:1px solid var(--line);}
+  details summary{font-family:var(--display); font-weight:700; font-size:17px; letter-spacing:-0.02em; cursor:pointer; list-style:none; display:flex; justify-content:space-between; gap:16px;}
+  details summary::-webkit-details-marker{display:none;}
+  details summary::after{content:"+"; color:var(--brand); font-family:var(--mono); font-size:18px;}
+  details[open] summary::after{content:"–";}
+  details p{margin:15px 0 0; font-size:14.5px; color:var(--dim); line-height:1.75;}
+
+  .final{text-align:center; background:linear-gradient(105deg,#F5CA43,#E75519 40%,#6465F5 70%,#E75519 90%,#F5CA43); background-size:280% 280%; animation:finalflow 14s ease infinite;}
+  @keyframes finalflow{0%{background-position:0% 50%;}50%{background-position:100% 50%;}100%{background-position:0% 50%;}}
+  @media (prefers-reduced-motion:reduce){.final{animation:none; background:var(--grad);}}
+  .final h2{color:#fff; font-size:clamp(30px,6.6vw,50px); margin-bottom:32px; line-height:1.15; letter-spacing:-0.035em;}
+  .final .btn-w{display:inline-flex; align-items:center; gap:9px; font-family:var(--sans); font-weight:800; font-size:17px; color:#7a2d06;
+    background:#fff; padding:18px 34px; border-radius:13px; text-decoration:none; transition:transform .16s;}
+  .final .btn-w:hover{transform:translateY(-2px);}
+
+  footer{background:#F2EFEC; color:var(--faint); padding:58px 0; font-size:13px; line-height:1.9;}
+  footer .top{display:flex; justify-content:space-between; gap:24px; flex-wrap:wrap; padding-bottom:30px; border-bottom:1px solid var(--line); margin-bottom:26px;}
+  footer .mk{font-family:var(--display); font-weight:800; font-size:22px; color:var(--ink); text-decoration:none; letter-spacing:-0.02em;}
+  footer .fnav{display:flex; gap:18px; flex-wrap:wrap;} footer .fnav a{color:var(--dim); text-decoration:none; font-family:var(--mono); font-size:12px;}
+  footer .biz{color:#6A6173; font-size:12px;}
+  .prov{font-family:var(--mono); font-size:10px; color:var(--faint); letter-spacing:0.04em; margin-top:24px;}
+
+  @media (max-width:560px){.cal-nums,.def{grid-template-columns:1fr;} .fr{grid-template-columns:1fr; gap:6px;}}
+</style>
+</head>
+<body>
+
+<!-- ===== INTERACTIVE HERO ===== -->
+<section class="hero" id="hero">
+  <div class="stars" id="stars"></div>
+  <div class="glow"></div>
+  <div class="glow2"></div>
+  <div class="cards" id="cards"></div>
+  <div class="scrim"></div>
+  <div class="hero-content">
+    <span class="htrust"><span class="dot"></span> 매달 33,000명의 사업자가 보는 브랜딩·마케팅·AEO/GEO</span>
+    <h1>보이지 않으면,<br>없는 것과 <span class="hl">같습니다.</span></h1>
+    <p class="sub">소비자에게도, AI에게도. 리필은 당신의 메시지가 <b>모든 콘텐츠로 발견되는 구조</b>, 사업의 성과로 잇는 구조를 만듭니다.</p>
+    <div class="cta-row" style="justify-content:center;">
+      <a class="btn-pri" href="https://refeeel.com/REcontent">무료 RE:KIT 보기 →</a>
+      <a class="btn-sec" href="https://refeeel.com/about">더 알아보기</a>
+    </div>
+  </div>
+  <div class="scroll">SCROLL ↓</div>
+</section>
+
+<!-- STORY / DISCOVERY THESIS -->
+<section class="story-sec">
+  <div class="wrap center">
+    <h2>모두에게 이유는 있습니다.<br>다만, 발견되지 않을 뿐.</h2>
+    <p class="lead">누구에게나 자신만의 스토리가 있어요.<br>그런데 뻔한 문구와 바이럴에 묻혀, <b>그 가치가 전달되지 않죠.</b></p>
+    <p class="bigline">이제는 <span class="hl">'좋은 상품'</span>이 아니라,<br><span class="hl">'발견되는 상품'</span>이 팔립니다.</p>
+  </div>
+</section>
+
+<!-- VALUE (리필을 거치면 — 구조의 변화) -->
+<section>
+  <style>
+   .ba{display:grid;gap:16px;margin-top:20px;}
+   .ba-row{display:grid;grid-template-columns:1fr 28px 1fr;align-items:center;gap:12px;border:1px solid var(--line);border-radius:14px;background:var(--card);padding:22px 24px;opacity:0;transform:translateY(16px);transition:opacity .6s ease,transform .6s ease;}
+   .ba-row.rf-in{opacity:1;transform:none;}
+   @media (prefers-reduced-motion:reduce){.ba-row{opacity:1;transform:none;transition:none;}}
+   .ba-b{font-size:14px;color:var(--faint);}
+   .ba-ar{font-family:var(--mono);color:var(--brand);text-align:center;font-size:15px;}
+   .ba-a{font-size:15px;font-weight:700;color:var(--ink);}
+   @media(max-width:600px){.ba-row{grid-template-columns:1fr;gap:5px;text-align:left;} .ba-ar{display:none;} .ba-b:after{content:" ↓ ";color:var(--brand);font-weight:700;}}
+  </style>
+  <div class="wrap center">
+    <h2>리필을 거치면,<br>이렇게 <span class="hl">달라져요.</span></h2>
+    <p class="lead">콘텐츠를 더 많이 만드는 게 아니에요. 메시지가 <b>소비자에게도 AI에게도 발견되는 구조</b>를 잡아요.</p>
+  </div>
+  <div class="wrap">
+    <div class="ba">
+      <div class="ba-row"><div class="ba-b">공식은 아는데, 왜 안 되는지 모르겠어요</div><div class="ba-ar">→</div><div class="ba-a">내 브랜드 기준·메시지가 정리된 전략서</div></div>
+      <div class="ba-row"><div class="ba-b">조회수만 높고, 매출은 그대로예요</div><div class="ba-ar">→</div><div class="ba-a">전환으로 이어지는 메시지 구조</div></div>
+      <div class="ba-row"><div class="ba-b">팔로워는 느는데, 문의는 0이에요</div><div class="ba-ar">→</div><div class="ba-a">한 명에게 또렷하게 가닿는 타겟</div></div>
+      <div class="ba-row"><div class="ba-b">AI 검색에 내 브랜드가 안 보여요</div><div class="ba-ar">→</div><div class="ba-a">소비자에게도 AI에게도 발견되는 브랜드</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- CALIBER -->
+<section class="bg2">
+  <div class="wrap center">
+    <p class="cal-head">70만 인플루언서 셀러부터<br><span class="hl">500억 매출 브랜드</span>까지.</p>
+    <p class="cal-sub">이미 리필을 거친 브랜드와 인플루언서들이에요.</p>
+    <div class="cal-nums">
+      <div><div class="n">33,000명</div><div class="k">매달 RE:FEEEL을 보는 사업자(MAU)</div></div>
+      <div><div class="n">58+</div><div class="k">전략을 함께한 브랜드·인플루언서</div></div>
+    </div>
+    <p class="prov">※ 70만·500억·58팀 등 수치는 최종 확인 후 확정</p>
+  </div>
+</section>
+
+<!-- FOUR FRAMEWORK -->
+<section>
+  <div class="wrap center">
+    <h2>표면만 바꿔서는,<br>성과가 나오지 않습니다.</h2>
+    <p class="lead">콘텐츠가 안 되는 건 <b>표면</b>(디자인·도구)만 바꿔왔기 때문이에요. 브랜드는 결국, 이 <b>네 가지 질문</b>이거든요.</p>
+  </div>
+  <div class="wrap">
+    <svg aria-hidden="true" width="0" height="0" style="position:absolute"><defs><linearGradient id="fgrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F5CA43"/><stop offset="0.5" stop-color="#E75519"/><stop offset="1" stop-color="#6465F5"/></linearGradient></defs></svg>
+    <div class="fflow" id="fflow">
+      <div class="fstep">
+        <div class="ficon"><svg viewBox="0 0 48 48"><circle class="ln" cx="24" cy="24" r="19" pathLength="1"/><circle class="ln" cx="24" cy="24" r="10" pathLength="1"/><circle class="dot" cx="24" cy="24" r="3"/></svg></div>
+        <div class="en4">01 · Target</div><div class="q4">누구에게</div><p>정확히 <b>누구의 문제</b>를 푸는가.</p>
+      </div>
+      <div class="fconn"></div>
+      <div class="fstep">
+        <div class="ficon"><svg viewBox="0 0 48 48"><path class="ln" d="M24 5 L28 20 L43 24 L28 28 L24 43 L20 28 L5 24 L20 20 Z" pathLength="1"/></svg></div>
+        <div class="en4">02 · Value</div><div class="q4">무엇을</div><p>그들에게 <b>어떤 변화</b>를 주는가.</p>
+      </div>
+      <div class="fconn"></div>
+      <div class="fstep">
+        <div class="ficon"><svg viewBox="0 0 48 48"><path class="ln" d="M43 6 L6 22 L22 27 L27 43 L43 6 Z" pathLength="1"/><path class="ln" d="M22 27 L43 6" pathLength="1"/></svg></div>
+        <div class="en4">03 · Channel</div><div class="q4">어떻게 전달</div><p>그 메시지를 <b>어디서, 어떻게</b> 닿게 하는가.</p>
+      </div>
+      <div class="fconn"></div>
+      <div class="fstep">
+        <div class="ficon"><svg viewBox="0 0 48 48"><path class="ln" d="M39 17 A16 16 0 1 0 41 28" pathLength="1"/><path class="ln" d="M38 7 L40 18 L29 16" pathLength="1"/></svg></div>
+        <div class="en4">04 · Business</div><div class="q4">어떤 관계로</div><p>한 번이 아니라, <b>계속 이어지는</b> 구조인가.</p>
+      </div>
+    </div>
+    <p class="four-foot">리필은 이 네 가지를 <b>'구조'로</b> 잡아요. 콘텐츠나 도구가 아니라 — <b>기준이 먼저, 도구는 그다음</b>이에요.</p>
+  </div>
+</section>
+
+<!-- PROOF -->
+<section class="bg2">
+  <div class="wrap center">
+    <h2>타겟과 가치만 또렷이 했을<br>뿐인데요.</h2>
+  </div>
+  <div class="wrap">
+    <div class="story">
+      <p class="q">메타 광고로만 매출을 내던 브랜드 대표님은, 바이럴 콘텐츠가 아닌— <b>타겟과 가치</b>만 드러낸 캐러셀 3개로, 매출이 <b>2배</b>가 되었습니다.</p>
+    </div>
+    <p class="insight">광고 소재나 바이럴이 이전에, <b>'누구에게, 무엇을'</b>이 또렷해지니까 — 같은 상품이지만 결과가 달라진 거죠.<br><span class="em">네 가지를 다 맞추면, 어떻게 될까요?</span></p>
+  </div>
+</section>
+
+<!-- AEO / GEO -->
+<section>
+  <div class="wrap center">
+    <h2>이제 검색이 아니라,<br>AI가 <span class="hl">추천</span>합니다.</h2>
+    <p class="lead">소비자는 더 이상 검색만 하지 않아요. AI에게 묻고, AI가 추천하는 <b>한두 개</b>만 봅니다. <b>AI의 2페이지는 존재하지 않거든요.</b></p>
+    <div class="def">
+      <div class="dcard"><div class="dl">AEO</div><p>답변 엔진 최적화 — AI가 질문에 답할 때 <b>내 브랜드를 인용</b>하게 만드는 구조.</p></div>
+      <div class="dcard"><div class="dl">GEO</div><p>생성형 검색 최적화 — AI가 추천하는 <b>한두 개 안에 드는</b> 메시지 설계.</p></div>
+    </div>
+    <p class="lead" style="margin-top:30px;">사람에게도 AI에게도 읽히도록 메시지를 구조화하는 것 — RE:KIT에서 바로 다룹니다.</p>
+    <div class="cta-row" style="justify-content:center;"><a class="btn-pri" href="https://refeeel.com/rekit071">AI 검색 RE:KIT 보기 →</a></div>
+  </div>
+</section>
+
+<!-- FIT (대상 / 자격선별) -->
+<section>
+  <div class="wrap center">
+    <h2>이런 분께 맞아요.</h2>
+    <p class="lead">규모·채널이 아니라, <b>경험은 쌓였는데 기준이 없는</b> 상태라면 — 여기서부터 시작하면 돼요.</p>
+  </div>
+  <div class="wrap">
+    <div class="fit">
+      <div class="fitcard yes">
+        <div class="ft">이런 분께 맞아요</div>
+        <ul>
+          <li>팔로워·조회수는 있는데 <b>문의·매출로는 안 이어지는</b> 분</li>
+          <li><b>인디 브랜드·셀러·크리에이터</b> — 경험은 많은데 <b>기준이 없는</b> 분</li>
+          <li><b>아마존·틱톡샵 등 해외 진출</b>을 준비하거나 막막한 분</li>
+          <li><b>AI·자동화</b>를 거의 안 써서 운영이 매번 버거운 분</li>
+        </ul>
+      </div>
+      <div class="fitcard no">
+        <div class="ft">이런 케이스는 맞지 않습니다</div>
+        <ul>
+          <li>매출보다 <b>조회수나 바이럴이 중요한</b> 분</li>
+          <li>기준보다 <b>예쁜 디자인·툴부터</b> 찾는 분</li>
+          <li>이번 달 <b>광고 매출만 빠르게</b> 필요한 분</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRODUCTS -->
+<section id="products">
+  <div class="wrap center">
+    <h2>막힌 지점부터 시작하세요.</h2>
+    <p class="lead">전부 할 필요 없어요. 지금 가장 막힌 단계 하나부터.</p>
+  </div>
+  <div class="wrap">
+    <div class="prod">
+      <a class="pcard feat" href="https://refeeel.com/brandingclassmain"><span class="badge">가장 먼저</span>
+        <div><div class="step">기준 세우기</div><div class="pname">RE:BRAND</div><div class="pdesc">9강으로 만드는 나만의 브랜드 전략서. "보는 게 아니라 쓰는 것"이에요.</div></div>
+        <div class="pright"><div class="price">99,000원</div><div class="go">클래스 →</div></div>
+      </a>
+      <a class="pcard" href="https://refeeel.com/REcontent">
+        <div><div class="step">매주 실행</div><div class="pname">RE:KIT</div><div class="pdesc">즉시 쓰는 브랜딩·마케팅 가이드. 주 1회, 5분. (현재 75편)</div></div>
+        <div class="pright"><div class="price">9,900원<small> /월</small></div><div class="go">구독 →</div></div>
+      </a>
+      <a class="pcard" href="https://refeeel.com/216">
+        <div><div class="step">시스템으로</div><div class="pname">RE:WORKSPACE</div><div class="pdesc">운영을 노션 시스템으로.</div></div>
+        <div class="pright"><div class="price">129,000원</div><div class="go">템플릿 →</div></div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- LADDER (발견의 4층위) -->
+<section class="bg2">
+  <style>
+   .ladder{display:grid;gap:12px;margin-top:10px;}
+   .lad-row{display:flex;align-items:center;gap:16px;border:1px solid var(--line);border-radius:14px;background:var(--card);padding:18px 20px;}
+   .lad-n{font-family:var(--display);font-weight:800;font-size:18px;color:var(--brand);flex:none;width:30px;}
+   .lad-row b{font-weight:800;color:var(--ink);}
+   .lad-d{font-size:14.5px;color:var(--dim);}
+   .lad-p{display:inline-block;margin-left:6px;font-size:12px;color:var(--faint);}
+   .lad-row.lad-next{border-style:dashed;border-color:var(--line-2);background:transparent;}
+   .lad-row.lad-next .lad-p{color:var(--brand);}
+   @media(max-width:600px){.lad-row{flex-direction:column;align-items:flex-start;gap:5px;}}
+  </style>
+  <div class="wrap center">
+    <h2>리필은 이렇게<br>움직여요.</h2>
+    <p class="lead">상품 하나하나가 아니라 — <b>기준에서 자동화까지</b> 이어지는 한 흐름이에요.</p>
+  </div>
+  <div class="wrap">
+    <div class="ladder">
+      <div class="lad-row"><span class="lad-n">01</span><div><b>기준</b> <span class="lad-d">— 메시지를 정의해요.</span><span class="lad-p">RE:BRAND · 컨설팅</span></div></div>
+      <div class="lad-row"><span class="lad-n">02</span><div><b>실행</b> <span class="lad-d">— 콘텐츠로 옮겨요.</span><span class="lad-p">RE:KIT · WORKSPACE</span></div></div>
+      <div class="lad-row"><span class="lad-n">03</span><div><b>발견</b> <span class="lad-d">— 소비자에게도 AI에게도 보이게 해요.</span><span class="lad-p">AEO · GEO</span></div></div>
+      <div class="lad-row lad-next"><span class="lad-n">04</span><div><b>자동화</b> <span class="lad-d">— 그 흐름을 AI로 굴려요.</span><span class="lad-p">AI 에이전트 · 준비 중</span></div></div>
+    </div>
+    <p class="four-foot">작은 브랜드가 혼자서도 '발견되는 구조'를 지속하게 — 그게 우리가 가는 방향이에요.</p>
+  </div>
+</section>
+
+<!-- CONSULTING -->
+<section class="bg2" id="consulting">
+  <div class="wrap center">
+    <h2>혼자 풀기 어렵다면,<br>제가 직접 봐드릴게요.</h2>
+    <p class="lead">인스타 계정을 진단하고, 포지셔닝·콘텐츠·메시지까지 방향을 직접 잡아드려요.</p>
+  </div>
+  <div class="wrap">
+    <div class="cons">
+      <div class="ccard">
+        <div class="ct">1:1 줌 컨설팅</div>
+        <div class="cd">신청서 → 사전 인스타 분석 → 줌 세션 → 컨설팅 리포트. 내 계정을 직접 진단받고 다음 액션을 가져가요.</div>
+        <div class="opt"><span>단건 · 1회</span><b>389,000원</b></div>
+        <div class="opt"><span>패키지 · 3회</span><b>990,000원</b></div>
+        <a class="cgo" href="https://refeeel.com/counsel">신청하기 →</a>
+      </div>
+      <div class="ccard feat">
+        <div class="ct">브랜드 전략 가이드라인</div>
+        <div class="cd">브랜드의 기준·포지셔닝·메시지·콘텐츠 전략을 하나의 전략 문서로 설계해 드리는 패키지예요.</div>
+        <div class="single">3,200,000원</div>
+        <div class="vat">VAT 별도</div>
+        <a class="cgo" href="https://pf.kakao.com/_yqrJn/chat" target="_blank" rel="noopener">상담 신청 →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FLAGSHIP -->
+<section>
+  <div class="wrap center">
+    <div class="flag-visual"><video id="flagvid" data-src="https://pub-587f756dff384f5b8d19d7a1d0b1acdb.r2.dev/KakaoTalk_20260617_104445309.mp4" loop muted playsinline preload="none"></video></div>
+    <h2>마케팅 전에 반드시 거쳐야 할<br>기초 공사예요.</h2>
+    <p class="lead">하루가 다르게 바뀌는 마케팅 전략이 아닙니다. 사업을 하고 있거나 준비 중이라면, 마케팅 이전에 다져야 할 실용서입니다.</p>
+    <div class="flag-meta" style="margin-top:22px;"><span>Class 00–09</span><span>워크북 포함</span></div>
+    <p class="flag-price">99,000원</p>
+    <p class="pull"><b>보고 끝내는 것이 아니라,</b><br>질문에 답해보세요.</p>
+    <div class="cta-row" style="justify-content:center; margin-top:0;"><a class="btn-pri" href="https://refeeel.com/brandingclassmain">클래스 보러가기 →</a></div>
+  </div>
+</section>
+
+<!-- FREE (sliding) + IG -->
+<section class="bg2" id="free">
+  <div class="wrap center">
+    <h2>이 순서로 읽어보세요.</h2>
+    <p class="lead">콘텐츠는 올리는데 성과가 안 난다면 — 원인이 보이는 순서로 정리한 무료 RE:KIT예요.</p>
+  </div>
+  <div class="marquee">
+    <div class="track" id="track">
+      <a class="kcard" href="https://refeeel.com/rekit071" target="_blank" rel="noopener"><div class="thumb"><img src="https://i.pinimg.com/1200x/64/6b/48/646b484b2a70b16dd8eaa02a749667c8.jpg" referrerpolicy="no-referrer" loading="lazy" decoding="async" alt="이미 10명 중 6명은 AI에게 묻고 산다"></div><div class="cap"><div class="tag">RE:KIT</div><h4>이미 10명 중 6명은 AI에게 묻고 산다</h4></div></a>
+      <a class="kcard" href="https://refeeel.com/rekit041" target="_blank" rel="noopener"><div class="thumb"><img src="https://i.pinimg.com/736x/6e/9d/35/6e9d35d0024b1c97f40a6c370ef3fc9e.jpg" referrerpolicy="no-referrer" loading="lazy" decoding="async" alt="팔지 않으면 팔리는 3단계 콘텐츠 퍼널"></div><div class="cap"><div class="tag">RE:KIT</div><h4>팔지 않으면 팔리는 3단계 콘텐츠 퍼널</h4></div></a>
+      <a class="kcard" href="https://refeeel.com/rekit037" target="_blank" rel="noopener"><div class="thumb"><img src="https://cdn.imweb.me/upload/S202505026d116fc085279/f7b703a1e24eb.jpg" referrerpolicy="no-referrer" loading="lazy" decoding="async" alt="차별점 찾는 프롬프트"></div><div class="cap"><div class="tag">RE:KIT</div><h4>차별점 찾는 프롬프트</h4></div></a>
+      <a class="kcard" href="https://refeeel.com/rekit036" target="_blank" rel="noopener"><div class="thumb"><img src="https://pub-587f756dff384f5b8d19d7a1d0b1acdb.r2.dev/69263454fadef2e737cca9c57025f285.jpg" referrerpolicy="no-referrer" loading="lazy" decoding="async" alt="사람은 타겟이 아니다"></div><div class="cap"><div class="tag">RE:KIT</div><h4>사람은 타겟이 아니다.</h4></div></a>
+      <a class="kcard" href="https://refeeel.com/rekit030" target="_blank" rel="noopener"><div class="thumb"><img src="https://cdn.imweb.me/upload/S202505026d116fc085279/dfddaa28861a0.png" referrerpolicy="no-referrer" loading="lazy" decoding="async" alt="사람들은 당신을 0.5초 만에 판단하고 결정한다"></div><div class="cap"><div class="tag">RE:KIT</div><h4>사람들은 당신을 0.5초 만에 판단하고 결정한다</h4></div></a>
+      <a class="kcard" href="https://refeeel.com/rekit022" target="_blank" rel="noopener"><div class="thumb"><img src="https://i.pinimg.com/1200x/50/da/48/50da48b3f1ddc40a86eb14c13d6bc40c.jpg" referrerpolicy="no-referrer" loading="lazy" decoding="async" alt="콘텐츠 공식이 안 먹히는 진짜 이유"></div><div class="cap"><div class="tag">RE:KIT</div><h4>콘텐츠 공식이 안 먹히는 진짜 이유</h4></div></a>
+      <a class="kcard" href="https://refeeel.com/rekit062" target="_blank" rel="noopener"><div class="thumb"><img src="https://i.pinimg.com/736x/ed/ba/ba/edbabafdfd5aeed3fd26ba7090ff6396.jpg" referrerpolicy="no-referrer" loading="lazy" decoding="async" alt="같은 사람의 두 계정, 사업으로 이어지거나 일기로 끝나거나"></div><div class="cap"><div class="tag">RE:KIT</div><h4>같은 사람의 두 계정, 사업으로 이어지거나 일기로 끝나거나</h4></div></a>
+    </div>
+  </div>
+  <div class="wrap">
+    <div class="capture">
+      <strong>매주 새 RE:KIT를 인스타에서 알림으로 받아보세요</strong>
+      <span>한 번만 알림 설정하면, 새 RE:KIT가 올라올 때마다 알려드려요.</span>
+      <a class="btn-pri" href="https://www.instagram.com/channel/AbYYT1QVYZ1OmCKl/" target="_blank" rel="noopener">인스타에서 알림받기 →</a>
+    </div>
+  </div>
+</section>
+
+<!-- ROUTER -->
+<section class="center" id="router">
+  <div class="wrap">
+    <h2>어디서부터 시작할지<br>모르겠다면.</h2>
+    <p class="lead">전부 할 필요 없어요. 무료 RE:KIT부터 가볍게 시작해보세요.</p>
+    <div class="cta-row"><a class="btn-pri" href="https://refeeel.com/REcontent">무료 RE:KIT 보기 →</a><a class="btn-sec" href="https://refeeel.com/about">더 알아보기</a></div>
+  </div>
+</section>
+
+<!-- ABOUT + FAQ -->
+<section class="bg2" id="about">
+  <div class="wrap center">
+    <h2>소비자에게도 AI에게도,<br><span class="hl">발견되는 브랜드</span>를 만듭니다.</h2>
+  </div>
+  <div class="wrap">
+    <div class="def">
+      <div class="dcard"><div class="dl">정의</div><p>브랜드의 메시지가 소비자에게도 AI에게도 '발견되는 구조'를 만드는 1인 브랜드 전략 시스템.</p></div>
+      <div class="dcard"><div class="dl">대상</div><p>인스타 팔로워 3천인데 문의가 0인 사업자.</p></div>
+      <div class="dcard"><div class="dl">구성</div><p>RE:BRAND(기준) · RE:KIT(실행) · RE:WORKSPACE(시스템) · 1:1 컨설팅.</p></div>
+      <div class="dcard"><div class="dl">근거</div><p>70만 인플루언서 셀러부터 500억 매출 브랜드까지 · 매달 33,000명 사용.</p></div>
+    </div>
+    <div class="faq">
+      <details open><summary>브랜딩을 왜 해야 하나요? 마케팅이랑 다른가요?</summary><p>브랜딩은 매출 구조이고, 마케팅은 도달 도구예요. 기준이 없으면 어떤 마케팅 도구를 써도 결과가 달라지지 않아요. 그래서 리필은 도구보다 기준을 먼저 잡습니다.</p></details>
+      <details><summary>무료 RE:KIT도 있는데, 굳이 클래스나 컨설팅을 결제할 이유가 있나요?</summary><p>RE:KIT은 바로 써먹는 '낱개 인사이트'예요. RE:BRAND 클래스와 1:1 컨설팅은 그 인사이트를 '내 브랜드의 기준과 순서'로 꿰어주는 과정이고요. 무료로 충분하면 RE:KIT만 보셔도 돼요. 매번 감으로 하는 게 반복된다면, 그때가 기준을 잡을 때예요.</p></details>
+      <details><summary>제 업종에도 되나요?</summary><p>네. 뷰티 셀러, 에스테틱·피부샵, 색조 화장품, 필라테스·PT샵까지 — 지금까지 58건의 1:1 컨설팅이 대부분 이런 소규모 사업자였어요. 업종이 아니라 '경험은 있는데 기준이 없는' 상태가 같으면 적용돼요.</p></details>
+      <details><summary>지금 매출이 급한데, 브랜딩이 먼저인가요?</summary><p>급할수록 기준이 먼저예요. 기준 없이 광고·콘텐츠에 돈을 부으면 같은 돈으로도 전환이 안 나거든요. 8억을 광고에 쓰고도 '뭘 팔아야 할지' 몰랐던 경우도 있었어요. 브랜딩은 같은 비용으로 더 높은 전환을 만드는 구조예요.</p></details>
+      <details><summary>광고 없이도 팔 수 있나요?</summary><p>네. 팔로워 1만에 댓글 3개인 계정보다, 팔로워 500에 댓글 50개인 계정이 더 잘 팔려요. 광고 없이 팔리는 계정은 대부분 후자예요. 숫자가 아니라 관계와 기준의 문제예요.</p></details>
+      <details><summary>AI 시대에 브랜딩이 더 중요해지는 이유는?</summary><p>이제 소비자는 검색만 하지 않고 AI에게 물어요. 그리고 AI가 추천하는 브랜드는 한두 개뿐이에요. AI의 2페이지는 존재하지 않거든요. 사람에게도 AI에게도 읽히도록 메시지를 구조화하는 것 — 그게 AEO·GEO예요.</p></details>
+      <details><summary>1:1 컨설팅은 어떻게 진행되나요?</summary><p>신청서 → 사전 인스타 분석 → 줌 세션 → 컨설팅 리포트 순서예요. 단건(1회 389,000원), 3회 패키지(990,000원), 그리고 브랜드 전략 가이드라인(320만원·VAT 별도)이 있어요.</p></details>
+      <!-- TODO(사람): 환불·효과 보장 정책 확정 시 FAQ 1개 추가 — 위험 반전은 전환에 직접 효과. 예: "효과가 없으면 환불되나요?" -->
+    </div>
+  </div>
+</section>
+
+<!-- FINAL -->
+<section class="final">
+  <div class="wrap">
+    <h2>당신의 실력은 충분해요.<br>이제 정리할 차례예요.</h2>
+    <a class="btn-w" href="https://refeeel.com/REcontent">무료 RE:KIT 보기 →</a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="top">
+      <a class="mk" href="https://refeeel.com">RE:FEEEL</a>
+      <div class="fnav"><a href="https://refeeel.com/REcontent">RE:KIT</a><a href="https://refeeel.com/store">PROGRAM</a><a href="https://refeeel.com/counsel">1:1 컨설팅</a><a href="https://refeeel.com/about">리필이란</a><a href="https://refeeel.com/faq">FAQ</a></div>
+    </div>
+    <div class="biz">낙타커넥트 · 대표 김솔이 · 사업자등록번호 815-33-01277<br>통신판매업 제2025-서울강남-03249호 · naktaaa00@gmail.com</div>
+  </div>
+</footer>
+
+<script>
+  // starfield
+  (function(){
+    var s=document.getElementById('stars'); if(!s) return; var n=120,h='';
+    for(var i=0;i<n;i++){var sz=(Math.random()*2+0.6).toFixed(1);h+='<span class="star" style="width:'+sz+'px;height:'+sz+'px;left:'+(Math.random()*100).toFixed(2)+'%;top:'+(Math.random()*100).toFixed(2)+'%;animation-delay:'+(Math.random()*3).toFixed(2)+'s;animation-duration:'+(2.2+Math.random()*2.6).toFixed(2)+'s"></span>';}
+    s.innerHTML=h;
+  })();
+  // floating hero cards
+  (function(){
+    var IMGS=["https://i.pinimg.com/736x/ed/ba/ba/edbabafdfd5aeed3fd26ba7090ff6396.jpg","https://i.pinimg.com/736x/41/2f/ec/412fec8f59b4818d37cf2e102652f97a.jpg","https://i.pinimg.com/736x/1b/98/13/1b9813bd8e40f822e31156bab94cd72b.jpg","https://i.pinimg.com/736x/2e/b5/b6/2eb5b6e07da0a70ce83d6c8bb4ee4d88.jpg","https://i.pinimg.com/736x/21/47/1c/21471c5291027ed5125a4c5eeeff7d8a.jpg","https://i.pinimg.com/736x/0a/5e/85/0a5e852e30090fee9c89e64f97e4b6c0.jpg","https://i.pinimg.com/736x/47/52/76/475276ef15f2ff31ab1f464d58d37ddb.jpg","https://i.pinimg.com/1200x/27/12/59/2712590ca5b0eddcedc6b72715dbdabf.jpg","https://i.pinimg.com/736x/24/5b/ce/245bce1fff8dc446f9569ba064064d5b.jpg","https://i.pinimg.com/736x/f6/43/0f/f6430f3f21da5ff8c95e991231906719.jpg","https://i.pinimg.com/736x/1d/12/cf/1d12cf89574d2c30533d0036efdf94c4.jpg","https://i.pinimg.com/736x/79/f4/bc/79f4bc51ee69406040dcc1a02971bc01.jpg"];
+    var L=[{x:7,y:15,w:186,r:-8,d:.045,o:0},{x:23,y:43,w:138,r:6,d:.028,o:1},{x:1,y:64,w:168,r:-5,d:.055,o:0},{x:73,y:11,w:198,r:7,d:.05,o:0},{x:87,y:38,w:148,r:-6,d:.035,o:1},{x:80,y:62,w:150,r:8,d:.058,o:0},{x:39,y:4,w:148,r:-4,d:.03,o:1},{x:57,y:15,w:126,r:5,d:.04,o:1},{x:12,y:84,w:148,r:5,d:.05,o:1},{x:84,y:84,w:136,r:-7,d:.05,o:0},{x:30,y:74,w:118,r:-6,d:.032,o:1}];
+    var el=document.getElementById('cards'); if(!el) return; var wraps=[], queue=[];
+    L.forEach(function(c,i){
+      var w=document.createElement('div'); w.className='cw'+(c.o?' opt':''); w.style.left=c.x+'%'; w.style.top=c.y+'%'; w.style.width=c.w+'px'; w.dataset.depth=c.d;
+      var card=document.createElement('div'); card.className='hcard'; card.style.setProperty('--r',c.r+'deg'); card.style.animationDuration=(6+Math.random()*4).toFixed(1)+'s'; card.style.animationDelay=(-Math.random()*5).toFixed(1)+'s';
+      var img=new Image(); img.decoding='async'; img.referrerPolicy='no-referrer';
+      card.appendChild(img); w.appendChild(card); el.appendChild(w); wraps.push(w);
+      queue.push({img:img, card:card, url:IMGS[i%IMGS.length]}); // src는 첫 페인트 후에 채움
+    });
+    // 첫 화면(텍스트)을 먼저 그린 뒤, 히어로 이미지를 4장씩만 동시에 순차 로딩 — 멈춘 이미지는 2.5초 후 placeholder 처리
+    var CONC=4, active=0;
+    function pump(){ while(active<CONC && queue.length){ active++; load(queue.shift()); } }
+    function load(item){
+      var img=item.img, card=item.card, done=false;
+      var go=function(){ if(done)return; done=true; clearTimeout(to); active--; pump(); };
+      var to=setTimeout(function(){ if(!(img.complete&&img.naturalWidth>0)){ card.classList.add('broken'); img.remove(); } go(); },2500);
+      img.onload=go; img.onerror=function(){ card.classList.add('broken'); img.remove(); go(); };
+      img.src=item.url;
+    }
+    if('requestIdleCallback' in window){ requestIdleCallback(pump,{timeout:1200}); } else { setTimeout(pump,200); }
+    var tx=0,ty=0,cx=0,cy=0,sY=0,raf=null, hero=document.getElementById('hero');
+    if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+      hero.addEventListener('mousemove',function(e){var r=this.getBoundingClientRect(); tx=e.clientX-r.width/2; ty=e.clientY-r.height/2; if(!raf)raf=requestAnimationFrame(loop);});
+      hero.addEventListener('mouseleave',function(){tx=0;ty=0; if(!raf)raf=requestAnimationFrame(loop);});
+      window.addEventListener('scroll',function(){ sY=window.pageYOffset||document.documentElement.scrollTop||0; if(!raf)raf=requestAnimationFrame(loop); },{passive:true});
+    }
+    function loop(){cx+=(tx-cx)*.08; cy+=(ty-cy)*.08; wraps.forEach(function(w){var d=parseFloat(w.dataset.depth); w.style.transform='translate3d('+(-cx*d).toFixed(1)+'px,'+((-cy*d)-(sY*d*0.22)).toFixed(1)+'px,0)';}); if(Math.abs(tx-cx)>.3||Math.abs(ty-cy)>.3){raf=requestAnimationFrame(loop);}else{raf=null;}}
+  })();
+  // marquee duplicate
+  (function(){var t=document.getElementById('track'); if(t) t.innerHTML+=t.innerHTML;})();
+  // flagship video: 화면에 보일 때만 로드·재생 (모바일 부하/크래시 방지)
+  (function(){
+    var v=document.getElementById('flagvid'); if(!v) return; var loaded=false;
+    if(!('IntersectionObserver' in window)){ v.src=v.dataset.src; v.autoplay=true; return; }
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){
+      if(e.isIntersecting){ if(!loaded){ loaded=true; v.src=v.dataset.src; } var p=v.play(); if(p&&p.catch)p.catch(function(){}); }
+      else { try{v.pause();}catch(_){} }
+    });},{threshold:.25});
+    io.observe(v);
+  })();
+  // scroll reveal for framework steps
+  (function(){
+    var steps=document.querySelectorAll('.fstep'); if(!steps.length) return;
+    if(window.matchMedia('(prefers-reduced-motion: reduce)').matches){ steps.forEach(function(s){s.classList.add('in');}); return; }
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in'); io.unobserve(e.target);}});},{threshold:.3});
+    steps.forEach(function(s){io.observe(s);});
+  })();
+  // count-up numbers (caliber)
+  (function(){
+    var els=document.querySelectorAll('.cal-nums .n'); if(!els.length) return;
+    var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    function run(el){
+      var raw=el.textContent.trim(); var m=raw.match(/[\d,]+/); if(!m) return;
+      var target=parseInt(m[0].replace(/,/g,''),10), pre=raw.slice(0,m.index), suf=raw.slice(m.index+m[0].length);
+      if(reduce||!target){ el.textContent=raw; return; }
+      var t0=null, dur=1400;
+      function step(ts){ if(!t0)t0=ts; var p=Math.min(1,(ts-t0)/dur), v=Math.floor((1-Math.pow(1-p,3))*target);
+        el.textContent=pre+v.toLocaleString('ko-KR')+suf; if(p<1) requestAnimationFrame(step); else el.textContent=raw; }
+      requestAnimationFrame(step);
+    }
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){run(e.target); io.unobserve(e.target);}});},{threshold:.6});
+    els.forEach(function(el){io.observe(el);});
+  })();
+  // before/after reveal (staggered)
+  (function(){
+    var rows=document.querySelectorAll('.ba-row'); if(!rows.length) return;
+    if(window.matchMedia('(prefers-reduced-motion: reduce)').matches){ rows.forEach(function(r){r.classList.add('rf-in');}); return; }
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){var r=e.target, i=[].indexOf.call(r.parentNode.children,r);
+      setTimeout(function(){r.classList.add('rf-in');}, i*90); io.unobserve(r);}});},{threshold:.4});
+    rows.forEach(function(r){io.observe(r);});
+  })();
+  // iframe 임베드 시 부모(imweb)에 콘텐츠 높이 전달 → iframe 높이 자동 조절(스크롤 중첩 방지)
+  (function(){
+    if(window.parent===window) return; // 단독 페이지로 열리면 불필요
+    function send(){ try{ parent.postMessage({refeeelHeight: document.documentElement.scrollHeight}, '*'); }catch(_){} }
+    window.addEventListener('load',send); window.addEventListener('resize',send);
+    setTimeout(send,1200); setTimeout(send,3000); setTimeout(send,6000);
+  })();
+</script>
+
+<!-- ===== AEO/GEO: 구조화 데이터 (AI가 인용하기 좋은 형식) ===== -->
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"Organization",
+      "name":"RE:FEEEL",
+      "alternateName":["리필","낙타커넥트"],
+      "url":"https://refeeel.com",
+      "description":"경험은 있는데 기준이 없는 소규모 사업자에게, 소비자에게도 AI에게도 '발견되는' 브랜드 구조를 만드는 1인 브랜드 전략 시스템.",
+      "founder":{"@type":"Person","name":"김솔이"},
+      "sameAs":["https://www.instagram.com/"]
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"브랜딩을 왜 해야 하나요? 마케팅이랑 다른가요?","acceptedAnswer":{"@type":"Answer","text":"브랜딩은 매출 구조이고, 마케팅은 도달 도구입니다. 기준이 없으면 어떤 마케팅 도구를 써도 결과가 달라지지 않습니다. 그래서 RE:FEEEL은 도구보다 기준을 먼저 잡습니다."}},
+        {"@type":"Question","name":"무료 RE:KIT도 있는데 굳이 클래스나 컨설팅을 결제할 이유가 있나요?","acceptedAnswer":{"@type":"Answer","text":"RE:KIT은 바로 써먹는 낱개 인사이트이고, RE:BRAND 클래스와 1:1 컨설팅은 그 인사이트를 내 브랜드의 기준과 순서로 꿰어주는 과정입니다."}},
+        {"@type":"Question","name":"제 업종에도 되나요?","acceptedAnswer":{"@type":"Answer","text":"네. 뷰티 셀러, 에스테틱·피부샵, 색조 화장품, 필라테스·PT샵 등 58건의 1:1 컨설팅이 대부분 이런 소규모 사업자였습니다. 업종이 아니라 경험은 있는데 기준이 없는 상태가 같으면 적용됩니다."}},
+        {"@type":"Question","name":"지금 매출이 급한데 브랜딩이 먼저인가요?","acceptedAnswer":{"@type":"Answer","text":"급할수록 기준이 먼저입니다. 기준 없이 광고·콘텐츠에 돈을 부으면 같은 돈으로도 전환이 나지 않습니다. 브랜딩은 같은 비용으로 더 높은 전환을 만드는 구조입니다."}},
+        {"@type":"Question","name":"AI 시대에 브랜딩이 더 중요해지는 이유는?","acceptedAnswer":{"@type":"Answer","text":"이제 소비자는 검색만 하지 않고 AI에게 묻습니다. AI가 추천하는 브랜드는 한두 개뿐이고, AI의 2페이지는 존재하지 않습니다. 사람에게도 AI에게도 읽히도록 메시지를 구조화하는 것이 AEO·GEO입니다."}},
+        {"@type":"Question","name":"1:1 컨설팅은 어떻게 진행되나요?","acceptedAnswer":{"@type":"Answer","text":"신청서, 사전 인스타 분석, 줌 세션, 컨설팅 리포트 순서입니다. 단건 389,000원, 3회 패키지 990,000원, 브랜드 전략 가이드라인 3,200,000원(VAT 별도)이 있습니다."}}
+      ]
+    }
+  ]
+}
+</script>
+
+</body>
+</html>
