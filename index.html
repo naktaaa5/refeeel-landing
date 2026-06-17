@@ -240,6 +240,37 @@
   .prov{font-family:var(--mono); font-size:10px; color:var(--faint); letter-spacing:0.04em; margin-top:24px;}
 
   @media (max-width:560px){.cal-nums,.def{grid-template-columns:1fr;} .fr{grid-template-columns:1fr; gap:6px;}}
+
+  /* ===== 모바일 가독성: 여백·줄간격 강화 ===== */
+  @media (max-width:600px){
+    :root{ --pad:26px; }
+    body{ line-height:1.8; }
+    section{ padding:112px 0; }
+    h2{ margin-bottom:26px; line-height:1.24; }
+    .lead{ line-height:1.95; }
+    .hero h1{ line-height:1.18; }
+    .hero .sub{ line-height:2; margin-bottom:42px; }
+    .bigline{ line-height:1.42; margin-top:54px; }
+    .fr{ padding:24px 0; }
+    .fr p{ line-height:1.8; }
+    .four-foot{ margin-top:34px; line-height:1.88; }
+    .insight{ line-height:1.92; margin-top:28px; }
+    .ba-row{ padding:24px; }
+    .pcard{ padding:28px 24px; gap:16px; }
+    .pcard .pdesc{ line-height:1.72; margin-top:9px; }
+    .ccard{ padding:30px 26px; }
+    .ccard .cd{ line-height:1.8; margin-bottom:24px; }
+    .fitcard{ padding:28px 24px; }
+    .fitcard li{ padding:14px 0 14px 26px; line-height:1.72; }
+    .dcard{ padding:26px; }
+    .dcard p{ line-height:1.72; }
+    .lad-row{ padding:20px 22px; }
+    details{ padding:24px 0; }
+    details summary{ line-height:1.4; }
+    details p{ line-height:1.9; margin-top:16px; }
+    .fstep p{ line-height:1.95; margin-top:24px; }
+    .kcard .cap{ padding:16px 16px 19px; }
+  }
 </style>
 </head>
 <body>
